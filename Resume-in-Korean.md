@@ -1,5 +1,8 @@
 
-< FOTA, FMM 프로젝트 >
+
+
+
+# < FOTA, FMM 프로젝트 >
 1) 진행기간
 2011.7 ~ 2013.12 [Assistant Engineer]
 2) 주요내용
@@ -13,9 +16,10 @@ Update/Find push 이벤트 수신 client 개발 및 유지보수
 5) 결과 및 성과
 - FOTA 기능 안정화로 단말 출시 전국가 서비스
 - 원격 제어 기능 확장
-- FMM 서비스 url : https://findmymobile.samsung.com
+- FMM 서비스 url : [https://findmymobile.samsung.com](https://findmymobile.samsung.com)
 
-< S-health 프로젝트 >
+
+# < S-health 프로젝트 >
 1) 진행기간
 2014.1 ~ 2014.8 [Assistant Engineer]
 2) 주요내용
@@ -28,7 +32,8 @@ S health application 신규 개발 및 한국 시장 서비스
 5) 결과 및 성과
 한국 시장 상용화 서비스
 
-< SamsungPay 프로젝트 >
+
+# < SamsungPay 프로젝트 >
 1) 진행기간
 2014.9 ~ 2020.6 [Engineer -> Staff Engineer]
 2) 주요내용
@@ -51,7 +56,7 @@ SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
 - MVVM 패턴 적용으로 잦은 UX 변경에 의한 개발 소요 시간 단축
 - 서비스 url : https://www.samsung.com/sec/samsung-pay/
 
-< 신규 기능 제안 T/F 활동 >
+# < 신규 기능 제안 T/F 활동 >
 1) 진행기간
 2018.2 ~ 2018.10 [Engineer]
 2) 주요내용
@@ -68,7 +73,7 @@ SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
 - 팀내 구축한 서버를 테스트용으로 활용
 - 임직원 생일선물 app 개발로 인사팀 업무 개선 및 임직원 사용성 제고
 
-< Homescreen one UI 프로젝트 >
+# < Homescreen one UI 프로젝트 >
 1) 진행기간
 2020.7 ~ 2021.9 [Staff Enginner]
 2) 주요내용

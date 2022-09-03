@@ -4,9 +4,9 @@
 
 # < FOTA, FMM 프로젝트 >
 1) 진행기간
-2011.7 ~ 2013.12 [Assistant Engineer]
+- 2011.7 ~ 2013.12 [Assistant Engineer]
 2) 주요내용
-FOTA(Firmware Over The Air), 단말 원격 제어(Find my mobile) client 개발
+- FOTA(Firmware Over The Air), 단말 원격 제어(Find my mobile) client 개발
 3) 본인이 기여한 점
 Update/Find push 이벤트 수신 client 개발 및 유지보수
 4) 사용한 기술스택 및 지식
@@ -21,30 +21,29 @@ Update/Find push 이벤트 수신 client 개발 및 유지보수
 
 # < S-health 프로젝트 >
 1) 진행기간
-2014.1 ~ 2014.8 [Assistant Engineer]
+- 2014.1 ~ 2014.8 [Assistant Engineer]
 2) 주요내용
-S health application 신규 개발 및 한국 시장 서비스
+- S health application 신규 개발 및 한국 시장 서비스
 3) 본인이 기여한 점
-만보계 UI 개발 (센서/watch 연동, 위젯 등)
+- 만보계 UI 개발 (센서/watch 연동, 위젯 등)
 4) 사용한 기술스택 및 지식
 - 언어 : Android, JAVA
 - 환경 및 협업툴 : Perforce, Jira, Hudson
 5) 결과 및 성과
-한국 시장 상용화 서비스
+- 한국 시장 상용화 서비스
 
 
 # < SamsungPay 프로젝트 >
 1) 진행기간
-2014.9 ~ 2020.6 [Engineer -> Staff Engineer]
+- 2014.9 ~ 2020.6 [Engineer -> Staff Engineer]
 2) 주요내용
-SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
+- SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
 3) 본인이 기여한 점
 - App Provisioning/Card Registraion UI 개발 및 logging/big data 이용한 사용성 개선
 - 국별 사용자 정보 보안 요구사항 개발
 - 파트너 Webview 개발 담당으로 Javascript 기반 UI 제공
 - 미/유럽/러 지역 특화 기능 UI 개발 : Prepaid debit card, Transport card, P2P 송금 등
 - 신규 모듈 설계/개발시 MVVM 패턴 적용, Rx java 이용 및 Room db, Livedata-Databinding 활용하여 개발
-- 담당 모듈 MVVM 패턴으로 refactoring
 - 신규 국가/파트너 런칭 지원 담당으로 제품 SW 시장 런칭 프로세스에 직접 참여
 4) 사용한 기술스택 및 지식
 - 언어 : Android, JAVA, RxJava, Javascript
@@ -58,7 +57,7 @@ SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
 
 # < 신규 기능 제안 T/F 활동 >
 1) 진행기간
-2018.2 ~ 2018.10 [Engineer]
+- 2018.2 ~ 2018.10 [Engineer]
 2) 주요내용
 - 신규 기능 제안 T/F : 소규모 부동산 투자 기능 개발 제안, 임직원 대상 앱 개발
 3) 본인이 기여한 점
@@ -75,9 +74,9 @@ SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
 
 # < Homescreen one UI 프로젝트 >
 1) 진행기간
-2020.7 ~ 2021.9 [Staff Enginner]
+- 2020.7 ~ 2021.9 [Staff Enginner]
 2) 주요내용
-단말 Homescreen Recents 기능 개발
+- 단말 Homescreen Recents 기능 개발
 3) 본인이 기여한 점
 - Android 11,12 버전 Recents 기능 UI 개발
 - 자사 통합 UI(one UI) 컨셉에 맞춰 단말별 UI 개발
@@ -85,5 +84,4 @@ SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
 - 언어 : Android, Java
 - 환경 및 협업툴 : Github, Jira, Slack, Jenkins, JUnit
 5) 결과 및 성과
-통합 UI 시장 출시
-
+- 통합 UI 시장 출시

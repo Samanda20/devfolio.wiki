@@ -45,7 +45,7 @@ SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
 - 미/유럽/러 지역 특화 기능 UI 개발 : Prepaid debit card, Transport card, P2P 송금 등
 - 신규 모듈 설계/개발시 MVVM 패턴 적용, Rx java 이용 및 Room db, Livedata-Databinding 활용하여 개발
 - 담당 모듈 MVVM 패턴으로 refactoring
-- 신규 국가/파트너 런칭 지원 담당으로 제품 SW 시장 런칭 프로세스에 기여
+- 신규 국가/파트너 런칭 지원 담당으로 제품 SW 시장 런칭 프로세스에 직접 참여
 4) 사용한 기술스택 및 지식
 - 언어 : Android, JAVA, RxJava, Javascript
 - 환경 및 협업툴 : Github, Jira, Slack, Jenkins, JUnit
@@ -70,7 +70,7 @@ SamsungPay application 한국/미국/유럽/러 개발 및 유지보수
 - 환경 및 협업툴 : Github, Jira, Jenkins, Django, SpringBoot, AWS
 - 관련 지식 : 블록체인 DApp
 5) 결과 및 성과
-- 팀내 구축한 서버를 테스트용으로 활용
+- 테스트 서버를 팀내 pre STG용으로 활용하여 개발 편이성 제공
 - 임직원 생일선물 app 개발로 인사팀 업무 개선 및 임직원 사용성 제고
 
 # < Homescreen one UI 프로젝트 >

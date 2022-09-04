@@ -28,7 +28,7 @@ Update/Find push 이벤트 수신 client 개발 및 유지보수
 - 만보계 UI 개발 (센서/watch 연동, 위젯 등)
 4) 사용한 기술스택 및 지식
 - 언어 : Android, JAVA
-- 환경 및 협업툴 : Perforce, Jira, Hudson
+- 환경 및 협업툴 : Perforce, Wiki, Jira, Hudson
 5) 결과 및 성과
 - 한국 시장 상용화 서비스
 
@@ -47,7 +47,7 @@ Update/Find push 이벤트 수신 client 개발 및 유지보수
 - 신규 국가/파트너 런칭 지원 담당으로 제품 SW 시장 런칭 프로세스에 직접 참여
 4) 사용한 기술스택 및 지식
 - 언어 : Android, JAVA, RxJava, Javascript
-- 환경 및 협업툴 : Github, Jira, Slack, Jenkins, JUnit
+- 환경 및 협업툴 : Github, Jira, Wiki, Slack, Jenkins, JUnit
 - 관련 지식 : Pay Tokenization, MST, FIDO, Trustzone
 5) 결과 및 성과
 - 한/미/러/유럽 시장 서비스 런칭
@@ -66,7 +66,7 @@ Update/Find push 이벤트 수신 client 개발 및 유지보수
 	AAC 활용한 MVVM 패턴 개발팀내 첫적용하여 개발
 4) 사용한 기술스택 및 지식
 - 언어 : Android, Java, Kotlin, RxJava, Python
-- 환경 및 협업툴 : Github, Jira, Jenkins, Django, SpringBoot, AWS
+- 환경 및 협업툴 : Github, Jira, Wiki, Jenkins, Django, SpringBoot, AWS
 - 관련 지식 : 블록체인 DApp
 5) 결과 및 성과
 - 테스트 서버를 팀내 pre STG용으로 활용하여 개발 편이성 제공
@@ -82,6 +82,6 @@ Update/Find push 이벤트 수신 client 개발 및 유지보수
 - 자사 통합 UI(one UI) 컨셉에 맞춰 단말별 UI 개발
 4) 사용한 기술스택 및 지식
 - 언어 : Android, Java
-- 환경 및 협업툴 : Github, Jira, Slack, Jenkins, JUnit
+- 환경 및 협업툴 : Github, Jira, Wiki, Slack, Jenkins, JUnit
 5) 결과 및 성과
 - 통합 UI 시장 출시
